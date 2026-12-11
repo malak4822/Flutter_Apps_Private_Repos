@@ -252,6 +252,22 @@ When I realized how much AI could help me learn and build, I found out that the 
 
 <br>
 
+### Description
+A Flappy Bird–style game I built in **4 hours at a hackathon** ([Flutter&Friends](https://flutterfriends.dev/)). Every game over pays out: instead of a plain death screen, you get a reward, a ready-to-paste AI prompt that migrates a Flutter app from Firebase (Firestore + Auth) to Supabase. Pick a prompt ("perfect prompt", "schema wizard", "storage exodus") and hit **COPY**.
+
+### Gameplay
+<img width="400" height="486" alt="0" src="https://github.com/user-attachments/assets/ac4cd09b-856f-4950-b873-dd62e23ad36c" />
+
+### Screenshots
+<img width="266" alt="Zrzut ekranu 2026-12-10 o 22 20 49" src="https://github.com/user-attachments/assets/b794d24f-27e5-4d09-85ce-bd3ed3c73e1e" />
+<img width="266" alt="Zrzut ekranu 2026-12-10 o 22 20 34" src="https://github.com/user-attachments/assets/d33fb344-4d46-46b4-9aaf-499216e8e708" />
+<img width="266" alt="1 Zrzut ekranu 2026-12-10 o 22 20 25" src="https://github.com/user-attachments/assets/e5f7881d-451f-4fc0-9f73-1c05ebcb1d94" />
+
+<br>
+---
+
+<br>
+
 <div align="center">
   <h2>📱 Rest Of My Mobile Development using Flutter</h2>
 </div>
