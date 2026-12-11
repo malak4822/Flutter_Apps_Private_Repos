@@ -14,16 +14,20 @@
   </div>
 </div>
 
+<br>
+
 ---
 
 <br>
 
 <div align="center">
   <h2>📱 My Mobile Development using Flutter</h2>
-  <p>I either contributed to building or built all of the applications below. <b> Years of shipping</b> them taught me how to keep repositories consistent and maintainable.</p>
+  <p>I either contributed to building or built all of the applications below. <b>Years of shipping</b> them taught me how to keep repositories consistent and maintainable.</p>
 </div>
 
+<br>
 
+---
 
 <br>
 
@@ -48,7 +52,7 @@ I am responsible for building the application and continuously expanding its fea
 - **State Management & Architecture:** A robust mix of `flutter_bloc`, `provider`, and `flutter_hooks`.
 - **Local Storage:** Fast local data persistence using `hive` and `shared_preferences`.
 - **Rich UI & Media:** Dynamic charts (`fl_chart`), complex animations (`flutter_animate`, `lottie`), responsive layouts (`flutter_screenutil`), and custom video playback (`media_kit`, `video_player`).
-- 
+
 <br>
 
 ---
@@ -153,9 +157,9 @@ I worked on enhancing and maintaining this commercial application. My contributi
 ### <img src='https://github.com/user-attachments/assets/73b0f6a6-7f51-4967-b4fd-7e9ff7436c8e' width='30'> Tips & Ideas
 If you encounter any inaccuracies or have any ideas, please email me at: [kmalak4822@gmail.com](mailto:kmalak4822@gmail.com)
 
-<br><br>
+<br>
 
-
+---
 
 <br>
 
@@ -195,8 +199,9 @@ This project consists of over 5,880 lines of code. "Praktyki Szkolne" is an app 
 ### <img src='https://github.com/user-attachments/assets/73b0f6a6-7f51-4967-b4fd-7e9ff7436c8e' width='30'> Tips & Ideas
 If you encounter any inaccuracies or have any ideas, please email me at: [kmalak4822@gmail.com](mailto:kmalak4822@gmail.com)
 
-<br><br>
+<br>
 
+---
 
 <br>
 
@@ -215,11 +220,11 @@ I co-developed this application from scratch and conducted deep R&D into native 
 - **Offline-First Resilience:** Local data queuing and secure storage to ensure zero packet loss when network connectivity is unavailable.
 - **Architecture & State Management:** Clean separation between Flutter UI/business logic and native Android platform code.
 
-<br><br>
+<br>
 
+---
 
-
-<br><br>
+<br>
 
 <div align="center">
   <h2>🌐 Commercial Web Development & Client Work</h2>
@@ -233,7 +238,11 @@ Beyond mobile engineering, I have delivered **8+ commercial websites** for busin
 | **Closer Together** | [🔗 closertogether.care](https://closertogether.care/) | Healthcare / Care platform - clean, accessible interface tailored to target users, full end-to-end setup and deployment. |
 | **Joanna Pęzińska** | [🔗 joannapezinska.pl](https://joannapezinska.pl/) | Personal brand & services portal - custom design implementation, CMS configuration, and direct stakeholder collaboration. |
 
-<br><br>
+<br>
+
+---
+
+<br>
 
 <div align="center">
   <h2>🤖 IoT, Hardware & AI-Assisted Embedded R&D</h2>
@@ -245,37 +254,46 @@ When I realized how much AI could help me learn and build, I found out that the 
   <h3>🎈 My Current R&D Project: Mobile-Controlled Robotic Airship (Helium Drone)</h3>
   <img width="720" alt="Mobile-Controlled Robotic Airship R&D" src="https://github.com/user-attachments/assets/048d163a-5897-4993-9cf0-3199308fde29" />
 </div>
+
 <br>
 
-
+---
 
 <br>
 
 <div align="center">
-  <h2> 🐥 Flame&Supabase Hackaton Game </h2>
+  <h2>🐥 Flame & Supabase Hackathon Game</h2>
 </div>
 
-
 ### Description
-A **Flappy Bird–style game** I built in **4 hours at a ( [Flutter&Friends](https://flutterfriends.dev/) Hackathon** ). Every game over pays out: instead of a plain death screen, you get a reward, a ready-to-paste AI prompt that migrates a Flutter app from Firebase (Firestore + Auth) to Supabase. Pick a prompt ("perfect prompt", "schema wizard", "storage exodus") and hit **COPY**. Game was made with [Flame](https://pub.dev/packages/flame) engine, I got second place.
+A **Flappy Bird–style game** I built in **4 hours** at the [Flutter & Friends](https://flutterfriends.dev/) Hackathon, where I **took second place**. Every game over pays out: instead of a plain death screen, you get a reward, a ready-to-paste AI prompt that migrates a Flutter app from Firebase (Firestore + Auth) to Supabase. Pick a prompt ("perfect prompt", "schema wizard", "storage exodus") and hit **COPY**. The game was made with the [Flame](https://pub.dev/packages/flame) engine.
 
 ### Gameplay
-<img width="400" height="486" alt="0" src="https://github.com/user-attachments/assets/ac4cd09b-856f-4950-b873-dd62e23ad36c" />
+<div align="center">
+  <img width="400" alt="Gameplay" src="https://github.com/user-attachments/assets/ac4cd09b-856f-4950-b873-dd62e23ad36c" />
+</div>
 
 ### Screenshots
-<img width="266" alt="Zrzut ekranu 2026-12-10 o 22 20 49" src="https://github.com/user-attachments/assets/b794d24f-27e5-4d09-85ce-bd3ed3c73e1e" />
-<img width="266" alt="Zrzut ekranu 2026-12-10 o 22 20 34" src="https://github.com/user-attachments/assets/d33fb344-4d46-46b4-9aaf-499216e8e708" />
-<img width="266" alt="1 Zrzut ekranu 2026-12-10 o 22 20 25" src="https://github.com/user-attachments/assets/e5f7881d-451f-4fc0-9f73-1c05ebcb1d94" />
+<div align="center">
+  <img width="266" alt="Screenshot 1" src="https://github.com/user-attachments/assets/b794d24f-27e5-4d09-85ce-bd3ed3c73e1e" />
+  <img width="266" alt="Screenshot 2" src="https://github.com/user-attachments/assets/d33fb344-4d46-46b4-9aaf-499216e8e708" />
+  <img width="266" alt="Screenshot 3" src="https://github.com/user-attachments/assets/e5f7881d-451f-4fc0-9f73-1c05ebcb1d94" />
+</div>
 
+<br>
 
-<br><br>
+---
 
+<br>
 
 <div align="center">
   <h2>📱 Rest Of My Mobile Development using Flutter</h2>
   Personal projects I built <b>entirely on my own</b> while learning, from first idea to working app.
 </div>
 
+<br>
+
+---
 
 <br>
 
@@ -304,7 +322,7 @@ Facei is a fun mobile app that lets you swap your nose with various fruits and c
 ### <img src='https://github.com/user-attachments/assets/73b0f6a6-7f51-4967-b4fd-7e9ff7436c8e' width='30'> Tips & Ideas
 If you encounter any inaccuracies or have any ideas, please email me at: [kmalak4822@gmail.com](mailto:kmalak4822@gmail.com)
 
-<br><br>
+<br>
 
 ---
 
@@ -331,7 +349,7 @@ If you encounter any inaccuracies or have any ideas, please email me at: [kmalak
 ### <img src='https://github.com/user-attachments/assets/73b0f6a6-7f51-4967-b4fd-7e9ff7436c8e' width='30'> Tips & Ideas
 If you encounter any inaccuracies or have any ideas, please email me at: [kmalak4822@gmail.com](mailto:kmalak4822@gmail.com)
 
-<br><br>
+<br>
 
 ---
 
@@ -359,7 +377,7 @@ This is a Flutter project. It scrapes data using HTTP requests and an external f
 ### <img src='https://github.com/user-attachments/assets/73b0f6a6-7f51-4967-b4fd-7e9ff7436c8e' width='30'> Tips & Ideas
 If you encounter any inaccuracies or have any ideas, please email me at: [kmalak4822@gmail.com](mailto:kmalak4822@gmail.com)
 
-<br><br>
+<br>
 
 ---
 
@@ -384,7 +402,7 @@ The Clone App is a fun Flutter app inspired by the music video ‘Błąd’ by �
 ### <img src='https://github.com/user-attachments/assets/73b0f6a6-7f51-4967-b4fd-7e9ff7436c8e' width='30'> Tips & Ideas
 If you encounter any inaccuracies or have any ideas, please email me at: [kmalak4822@gmail.com](mailto:kmalak4822@gmail.com)
 
-<br><br>
+<br>
 
 ---
 
@@ -408,7 +426,7 @@ Flunny is a Flutter app that assists in playing the real-life game "Flanki" by t
 ### <img src='https://github.com/user-attachments/assets/73b0f6a6-7f51-4967-b4fd-7e9ff7436c8e' width='30'> Tips & Ideas
 If you encounter any inaccuracies or have any ideas, please email me at: [kmalak4822@gmail.com](mailto:kmalak4822@gmail.com)
 
-<br><br>
+<br>
 
 ---
 
@@ -419,19 +437,19 @@ If you encounter any inaccuracies or have any ideas, please email me at: [kmalak
 ### Description
 Jap-Eng XML Translator is a mobile application developed using Flutter. While the project was not completed, it aimed to provide English to Japanese translation. The name derives from the format of the file used to save translated words.
 
+### Features
+- XML Package
+- CustomPaint
+
 ### Screenshots
 <div align="center">
   <img src='https://github.com/user-attachments/assets/1e224098-4556-4ca4-bc4f-e84d0eceda38' width='400'>
 </div>
 
-### Features
-- XML Package
-- CustomPaint
-
 ### <img src='https://github.com/user-attachments/assets/73b0f6a6-7f51-4967-b4fd-7e9ff7436c8e' width='30'> Tips & Ideas
 If you encounter any inaccuracies or have any ideas, please email me at: [kmalak4822@gmail.com](mailto:kmalak4822@gmail.com)
 
-<br><br>
+<br>
 
 ---
 
@@ -439,12 +457,13 @@ If you encounter any inaccuracies or have any ideas, please email me at: [kmalak
 
 # Toipy
 
+### Description
 This was an unfinished application that included Google Maps and a user sign-in system, discontinued due to the existence of similar apps in the market.
 
 ### <img src='https://github.com/user-attachments/assets/73b0f6a6-7f51-4967-b4fd-7e9ff7436c8e' width='30'> Tips & Ideas
 If you encounter any inaccuracies or have any ideas, please email me at: [kmalak4822@gmail.com](mailto:kmalak4822@gmail.com)
 
-<br><br>
+<br>
 
 ---
 
