@@ -254,7 +254,9 @@ When I realized how much AI could help me learn and build, I found out that the 
 
 <div align="center">
   <h2> 🐥 Flame&Supabase Hackaton Game </h2>
-  <p>Personal projects I built **entirely on my own** while learning, from first idea to working app.</p>
+</div>
+<div align="center">
+Personal projects I built **entirely on my own** while learning, from first idea to working app.
 </div>
 
 ### Description
