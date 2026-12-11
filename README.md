@@ -252,8 +252,12 @@ When I realized how much AI could help me learn and build, I found out that the 
 
 <br>
 
+<div align="center">
+  <h2> 🐥 Flame&Supabase Hackaton Game </h2>
+</div>
+
 ### Description
-A Flappy Bird–style game I built in **4 hours at a hackathon** ([Flutter&Friends](https://flutterfriends.dev/)). Every game over pays out: instead of a plain death screen, you get a reward, a ready-to-paste AI prompt that migrates a Flutter app from Firebase (Firestore + Auth) to Supabase. Pick a prompt ("perfect prompt", "schema wizard", "storage exodus") and hit **COPY**.
+A **Flappy Bird–style game** I built in **4 hours at a ([Flutter&Friends](https://flutterfriends.dev/) Hackathon** ). Every game over pays out: instead of a plain death screen, you get a reward, a ready-to-paste AI prompt that migrates a Flutter app from Firebase (Firestore + Auth) to Supabase. Pick a prompt ("perfect prompt", "schema wizard", "storage exodus") and hit **COPY**. I got second place.
 
 ### Gameplay
 <img width="400" height="486" alt="0" src="https://github.com/user-attachments/assets/ac4cd09b-856f-4950-b873-dd62e23ad36c" />
