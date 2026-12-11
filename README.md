@@ -20,9 +20,9 @@
 
 <div align="center">
   <h2>📱 My Mobile Development using Flutter</h2>
+  <p>I either contributed to building or built all of the applications below. <b> Years of shipping</b> them taught me how to keep repositories consistent and maintainable.</p>
 </div>
 
-I either built or significantly contributed to all of the applications below. Years of shipping them taught me how to keep repositories consistent and maintainable.
 
 
 <br>
@@ -155,7 +155,7 @@ If you encounter any inaccuracies or have any ideas, please email me at: [kmalak
 
 <br><br>
 
----
+
 
 <br>
 
@@ -197,7 +197,6 @@ If you encounter any inaccuracies or have any ideas, please email me at: [kmalak
 
 <br><br>
 
----
 
 <br>
 
@@ -218,7 +217,7 @@ I co-developed this application from scratch and conducted deep R&D into native 
 
 <br><br>
 
----
+
 
 <br><br>
 
@@ -256,8 +255,6 @@ When I realized how much AI could help me learn and build, I found out that the 
   <h2> 🐥 Flame&Supabase Hackaton Game </h2>
 </div>
 
-Personal projects I built **entirely on my own** while learning, from first idea to working <a></a> app.
-
 
 ### Description
 A **Flappy Bird–style game** I built in **4 hours at a ( [Flutter&Friends](https://flutterfriends.dev/) Hackathon** ). Every game over pays out: instead of a plain death screen, you get a reward, a ready-to-paste AI prompt that migrates a Flutter app from Firebase (Firestore + Auth) to Supabase. Pick a prompt ("perfect prompt", "schema wizard", "storage exodus") and hit **COPY**. Game was made with [Flame](https://pub.dev/packages/flame) engine, I got second place.
@@ -276,10 +273,9 @@ A **Flappy Bird–style game** I built in **4 hours at a ( [Flutter&Friends](htt
 
 <div align="center">
   <h2>📱 Rest Of My Mobile Development using Flutter</h2>
-  Personal projects I built **entirely on my own** while learning, from first idea to working app.
+  Personal projects I built <b>entirely on my own</b> while learning, from first idea to working app.
 </div>
 
----
 
 <br>
 
