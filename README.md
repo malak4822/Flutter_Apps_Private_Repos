@@ -267,18 +267,14 @@ A **Flappy Bird–style game** I built in **4 hours at a ( [Flutter&Friends](htt
 <img width="266" alt="Zrzut ekranu 2026-12-10 o 22 20 34" src="https://github.com/user-attachments/assets/d33fb344-4d46-46b4-9aaf-499216e8e708" />
 <img width="266" alt="1 Zrzut ekranu 2026-12-10 o 22 20 25" src="https://github.com/user-attachments/assets/e5f7881d-451f-4fc0-9f73-1c05ebcb1d94" />
 
-<br>
----
 
-<br>
+<br><br>
+
 
 <div align="center">
   <h2>📱 Rest Of My Mobile Development using Flutter</h2>
+  Personal projects I built **entirely on my own** while learning, from first idea to working app.
 </div>
-
-Applications below I developed **on my own**.
-
-<br>
 
 ---
 
